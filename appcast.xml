@@ -6,15 +6,15 @@
     <description>Automatic updates for beeCaptions.</description>
     <language>en</language>
     <item>
-      <title>Version 2.0.6</title>
-      <pubDate>Mon, 13 Jul 2026 09:52:57 +0000</pubDate>
-      <sparkle:version>351</sparkle:version>
-      <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
+      <title>Version 2.1.1</title>
+      <pubDate>Mon, 13 Jul 2026 11:35:51 +0000</pubDate>
+      <sparkle:version>354</sparkle:version>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
-          url="https://github.com/Fadeawayyy/beecaptions-updates/releases/download/v2.0.6/beeCaptions-2.0.6.dmg"
+          url="https://github.com/Fadeawayyy/beecaptions-updates/releases/download/v2.1.1/beeCaptions-2.1.1.dmg"
           type="application/octet-stream"
-          sparkle:edSignature="42pO2i8npGQclO4uQqjfu4vYfyXB/D9loVEI0W8d5+3CPadW0vKUE5yZjyr5GpdmO86UcQn/93dUOyR1dTcUBw==" length="82806434"/>
+          sparkle:edSignature="QUSfeC7paryiVpzr6NpuNMtq4pBLk3b5SMr1IcZ+LDr0XF3uhO66ZHx2CwyvagWkBgNbDNaOWfaOgxlss2gzAg==" length="82867174"/>
     </item>
   </channel>
 </rss>
